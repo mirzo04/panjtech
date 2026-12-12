@@ -33,9 +33,26 @@ header {
     border-bottom: 1px solid #252d43;
 }
 
-.logo {
-    font-size: 26px;
-    font-weight: bold;
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+}
+
+.brand-name {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+}
+
+.brand-name span {
     color: #a78bfa;
 }
 
@@ -190,7 +207,22 @@ footer {
 <body>
 
 <header>
-    <div class="logo">PanjTech.</div>
+    <header>
+    <a class="brand" href="#home">
+        <svg class="brand-mark" viewBox="0 0 100 100">
+            <defs>
+                <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#e9d5ff"/>
+                    <stop offset="100%" stop-color="#6d28d9"/>
+                </linearGradient>
+            </defs>
+            <path d="M22 82V18h34c20 0 31 10 31 27S76 72 56 72H40V82H22zm18-27h15c9 0 14-4 14-10s-5-10-14-10H40v20z" fill="url(#purple)"/>
+            <path d="M9 64C22 91 75 91 91 42" fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="17" cy="30" r="4" fill="#c4b5fd"/>
+            <circle cx="9" cy="42" r="3" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-name">Panj<span>Tech</span></span>
+    </a>
     <nav>
         <a href="#home">Главная</a>
         <a href="#apps">Приложения</a>
