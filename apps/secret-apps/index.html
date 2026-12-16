@@ -20,8 +20,12 @@
     .section{margin-top:76px}.section h2{font-size:30px;letter-spacing:-1px}.section>p{margin-top:12px;color:var(--muted);max-width:760px}
     .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.feature{padding:22px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(24,35,59,.85),rgba(15,23,40,.85))}.feature b{display:block;font-size:16px}.feature p{margin-top:8px;color:var(--muted);font-size:13px}
     .note{margin-top:30px;padding:22px;border-left:3px solid var(--purple);border-radius:0 14px 14px 0;background:rgba(151,120,255,.08);color:#d8d1f5;font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px;align-items:start}
+    .shot{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(24,35,59,.9),rgba(15,23,40,.9));box-shadow:0 16px 38px rgba(0,0,0,.18)}
+    .shot img{display:block;width:100%;height:auto;aspect-ratio:9/19.5;object-fit:cover;background:#111a2d}
+    .shot figcaption{padding:15px 16px 17px;font-weight:700;font-size:14px}.shot figcaption span{display:block;margin-top:3px;color:var(--muted);font-size:12px;font-weight:400}
     footer{padding:26px 0;border-top:1px solid var(--line);color:#8792ac;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:700px){.hero{grid-template-columns:1fr;gap:15px}main{padding-top:55px}.app-art{min-height:220px}.app-icon{width:150px;height:150px;font-size:72px;border-radius:38px}.features{grid-template-columns:1fr}.section{margin-top:55px}h1{letter-spacing:-1.8px}.lead{font-size:15px}}
+    @media(max-width:700px){.hero{grid-template-columns:1fr;gap:15px}main{padding-top:55px}.app-art{min-height:220px}.app-icon{width:150px;height:150px;font-size:72px;border-radius:38px}.features{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}.section{margin-top:55px}h1{letter-spacing:-1.8px}.lead{font-size:15px}}
   </style>
 </head>
 <body>
@@ -42,6 +46,15 @@
         <article class="feature"><b>🔒 Контроль доступа</b><p>Настройка поведения блокировки при возвращении в приложение.</p></article>
       </div>
       <div class="note">Secret Apps ещё находится в разработке. Список функций и детали могут измениться по мере тестирования и развития проекта.</div>
+    </section>
+    <section class="section" aria-labelledby="screenshots-title">
+      <h2 id="screenshots-title">Как выглядит Secret Apps</h2>
+      <p>Несколько экранов приложения — от защищённого входа до списка приложений и настроек.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="Screenshot_2026-12-16-08-15-01-432_com.secretapps.vault.jpg" alt="Экран входа Secret Apps с PIN-кодом" loading="lazy"><figcaption>Защита PIN-кодом<span>Экран входа в приложение</span></figcaption></figure>
+        <figure class="shot"><img src="Screenshot_2026-12-16-08-15-43-364_com.secretapps.vault.jpg" alt="Главный экран Secret Apps со списком приложений" loading="lazy"><figcaption>Мои приложения<span>Поиск и список приложений</span></figcaption></figure>
+        <figure class="shot"><img src="Screenshot_2026-12-16-08-15-57-898_com.secretapps.vault.jpg" alt="Окно настроек Secret Apps" loading="lazy"><figcaption>Настройки<span>Управление PIN-кодом и приложением</span></figcaption></figure>
+      </div>
     </section>
   </div></main>
   <footer><div class="container foot"><span><strong style="color:#d7ceff">PanjTech</strong> · Secret Apps</span><span>© 2026 PanjTech</span></div></footer>
