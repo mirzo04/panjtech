@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/tj/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/apps/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/apps/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/en/apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/apps/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/apps/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/tj/apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/apps/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/apps/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/apps/secret-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/apps/secret-apps/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/en/apps/secret-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/apps/secret-apps/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/tj/apps/secret-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/apps/secret-apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/apps/secret-apps/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/about/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/about/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/about/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/about/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mirzo04.github.io/panjtech/tj/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/about/" />
+    <xhtml:link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/about/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
