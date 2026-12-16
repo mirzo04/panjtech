@@ -24,6 +24,20 @@
     .shot{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(24,35,59,.9),rgba(15,23,40,.9));box-shadow:0 16px 38px rgba(0,0,0,.18)}
     .shot img{display:block;width:100%;height:auto;aspect-ratio:9/19.5;object-fit:cover;background:#111a2d}
     .shot figcaption{padding:15px 16px 17px;font-weight:700;font-size:14px}.shot figcaption span{display:block;margin-top:3px;color:var(--muted);font-size:12px;font-weight:400}
+
+    .shot img{cursor:zoom-in;transition:transform .25s ease}
+    .shot:hover img{transform:scale(1.025)}
+    .lightbox{width:min(94vw,900px);max-width:none;max-height:92vh;margin:auto;padding:18px;border:1px solid var(--line);border-radius:20px;background:#0b1020;color:var(--text);box-shadow:0 25px 90px rgba(0,0,0,.65)}
+    .lightbox::backdrop{background:rgba(3,6,15,.88);backdrop-filter:blur(7px)}
+    .lightbox-top{display:flex;justify-content:flex-end;margin-bottom:8px}
+    .lightbox button{border:1px solid var(--line);border-radius:12px;background:#18223a;color:white;padding:10px 14px;font:inherit;cursor:pointer}
+    .lightbox button:hover{background:#2a3655}
+    .lightbox-content{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px}
+    .lightbox-image-wrap{min-width:0;display:grid;place-items:center;max-height:76vh}
+    .lightbox-image-wrap img{display:block;max-width:100%;max-height:76vh;width:auto;height:auto;object-fit:contain;border-radius:10px}
+    .lightbox-caption{text-align:center;color:var(--muted);font-size:13px;padding-top:12px}
+    @media(max-width:520px){.lightbox{padding:10px}.lightbox-content{gap:5px}.lightbox button{padding:9px 10px}.lightbox-image-wrap img{max-height:70vh}}
+
     footer{padding:26px 0;border-top:1px solid var(--line);color:#8792ac;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:700px){.hero{grid-template-columns:1fr;gap:15px}main{padding-top:55px}.app-art{min-height:220px}.app-icon{width:150px;height:150px;font-size:72px;border-radius:38px}.features{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}.section{margin-top:55px}h1{letter-spacing:-1.8px}.lead{font-size:15px}}
   </style>
@@ -57,6 +71,49 @@
       </div>
     </section>
   </div></main>
+
+  <dialog class="lightbox" id="screenshot-lightbox" aria-label="Просмотр скриншотов Secret Apps">
+    <div class="lightbox-top"><button type="button" id="lightbox-close" aria-label="Закрыть просмотр">Закрыть ✕</button></div>
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-prev" aria-label="Предыдущий скриншот">←</button>
+      <div class="lightbox-image-wrap"><img id="lightbox-image" alt=""><div class="lightbox-caption" id="lightbox-caption"></div></div>
+      <button type="button" id="lightbox-next" aria-label="Следующий скриншот">→</button>
+    </div>
+  </dialog>
+  <script>
+    (() => {
+      const shots = [...document.querySelectorAll('.shot img')];
+      const dialog = document.getElementById('screenshot-lightbox');
+      const preview = document.getElementById('lightbox-image');
+      const caption = document.getElementById('lightbox-caption');
+      let current = 0;
+      function show(index) {
+        current = (index + shots.length) % shots.length;
+        const shot = shots[current];
+        preview.src = shot.src;
+        preview.alt = shot.alt;
+        caption.textContent = shot.closest('figure').querySelector('figcaption').innerText;
+      }
+      shots.forEach((shot, index) => {
+        shot.tabIndex = 0;
+        shot.setAttribute('role', 'button');
+        shot.setAttribute('aria-label', 'Увеличить: ' + shot.alt);
+        shot.addEventListener('click', () => { show(index); dialog.showModal(); });
+        shot.addEventListener('keydown', event => {
+          if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); show(index); dialog.showModal(); }
+        });
+      });
+      document.getElementById('lightbox-close').addEventListener('click', () => dialog.close());
+      document.getElementById('lightbox-prev').addEventListener('click', () => show(current - 1));
+      document.getElementById('lightbox-next').addEventListener('click', () => show(current + 1));
+      dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+      dialog.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') show(current - 1);
+        if (event.key === 'ArrowRight') show(current + 1);
+      });
+    })();
+  </script>
+
   <footer><div class="container foot"><span><strong style="color:#d7ceff">PanjTech</strong> · Secret Apps</span><span>© 2026 PanjTech</span></div></footer>
 </body>
 </html>
