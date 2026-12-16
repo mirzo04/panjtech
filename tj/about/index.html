@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1a">
+  <meta name="description" content="Узнайте больше о PanjTech: наша история, миссия, принципы и планы развития.">
+  <title>Дар бораи PanjTech — Технологии. Барномаҳо. Инновации.</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090d1a;--surface:#111a2d;--text:#f7f7ff;--muted:#aab5cc;--purple:#9b7bff;--bright:#b7a0ff;--line:rgba(177,159,255,.17);--max:1080px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{min-width:320px;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+    a{color:inherit}a:focus-visible{outline:3px solid var(--bright);outline-offset:4px}
+    .container{width:min(var(--max),88%);margin:auto}
+    .skip{position:absolute;top:-60px;left:12px;z-index:20;padding:10px;background:white;color:#111}.skip:focus{top:12px}
+    header{position:sticky;top:0;z-index:5;background:rgba(9,13,26,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:23px;font-weight:850;letter-spacing:-.8px}.brand span{color:var(--bright)}
+    .mark{width:42px;height:42px}
+    nav{display:flex;gap:27px}nav a{color:#c6cce0;text-decoration:none;font-size:14px}nav a:hover,nav a[aria-current=page]{color:var(--bright)}
+    .hero{padding:100px 0 80px;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(112,75,220,.25),transparent 60%),linear-gradient(180deg,#0d1428,var(--bg))}
+    .eyebrow{display:inline-block;padding:6px 13px;border:1px solid var(--line);border-radius:99px;background:rgba(112,82,205,.1);color:#d2c5ff;font-size:12px;font-weight:750;letter-spacing:1.4px;text-transform:uppercase}
+    h1{margin-top:22px;font-size:clamp(42px,7vw,70px);line-height:1.1;letter-spacing:-3px}h1 span{color:var(--bright)}
+    .intro{max-width:720px;margin:22px auto 0;color:var(--muted);font-size:17px}
+    .hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:0 20px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-size:14px;font-weight:750;transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-2px)}.primary{border-color:transparent;background:linear-gradient(135deg,#8b65f2,#6844cf);box-shadow:0 10px 28px rgba(112,75,220,.22)}.secondary{background:rgba(255,255,255,.025);color:#e6e2ff}
+    section.content{padding:78px 0}
+    .section-head{max-width:680px;margin:0 auto 34px;text-align:center}.kicker{color:var(--bright);font-size:12px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
+    h2{margin-top:8px;font-size:clamp(29px,4vw,40px);line-height:1.2;letter-spacing:-1.3px}
+    .section-head p{margin-top:12px;color:var(--muted)}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .panel{padding:27px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(24,35,59,.9),rgba(15,23,40,.9))}
+    .panel .symbol{width:43px;height:43px;display:grid;place-items:center;margin-bottom:16px;border-radius:13px;background:rgba(151,120,255,.14);color:#d4c8ff;font-size:21px}
+    h3{font-size:21px;letter-spacing:-.5px}.panel p{margin-top:10px;color:var(--muted);font-size:14px}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .value{padding:23px 19px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.025)}
+    .value b{display:block;color:#e3d9ff;font-size:16px}.value p{margin-top:8px;color:var(--muted);font-size:13px}
+    .roadmap{max-width:790px;margin:auto;display:grid;gap:13px}
+    .step{display:grid;grid-template-columns:44px 1fr;gap:15px;align-items:start;padding:19px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}
+    .number{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:rgba(151,120,255,.15);color:var(--bright);font-weight:850}
+    .step p{margin-top:4px;color:var(--muted);font-size:14px}
+    .closing{padding:55px 25px;border:1px solid var(--line);border-radius:22px;background:radial-gradient(ellipse at 50% 0,rgba(112,75,220,.2),transparent 70%),#111a2d;text-align:center}
+    .closing p{max-width:590px;margin:13px auto 23px;color:var(--muted)}
+    footer{padding:28px 0;color:#8792ac;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#d7ceff;font-size:14px}
+    @media(max-width:680px){.container{width:min(100% - 36px,var(--max))}.nav{flex-direction:column;justify-content:center;padding:12px 0;gap:9px}nav{width:100%;justify-content:center;gap:22px}nav a{font-size:13px}.hero{padding:75px 0 60px}h1{letter-spacing:-2px}.intro{font-size:15px}.story{grid-template-columns:1fr}.values{grid-template-columns:1fr}.content{padding:62px 0!important}.foot{justify-content:center;text-align:center}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  .language-switch{display:flex;align-items:center;gap:5px;flex-shrink:0}.language-switch a{padding:5px 8px;border:1px solid rgba(177,159,255,.18);border-radius:8px;color:#c6cce0;text-decoration:none;font-size:11px;font-weight:800}.language-switch a[aria-current=page]{background:rgba(151,120,255,.18);color:#fff;border-color:rgba(183,160,255,.45)}@media(max-width:430px){.language-switch{margin:0 auto 10px}}\n</style>
+<link rel="alternate" hreflang="ru" href="https://mirzo04.github.io/panjtech/about/"><link rel="alternate" hreflang="en" href="https://mirzo04.github.io/panjtech/en/about/"><link rel="alternate" hreflang="tg" href="https://mirzo04.github.io/panjtech/tj/about/"><link rel="alternate" hreflang="x-default" href="https://mirzo04.github.io/panjtech/about/"></head>
+<body>
+  <a class="skip" href="#main">Гузаштан ба муҳтаво</a>
+  <header><div class="container nav">
+    <a class="brand" href="../" aria-label="PanjTech — главная">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 82V18h34c20 0 31 10 31 27S76 72 56 72H40V82H22zm18-27h15c9 0 14-4 14-10s-5-10-14-10H40v20z" fill="#a78bfa"/><path d="M9 64C22 91 75 91 91 42" fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/></svg>
+      Panj<span>Tech</span>
+    </a>
+    <nav aria-label="Основная навигация"><a href="../">Асосӣ</a><a href="../apps/">Барномаҳо</a><a href="./" aria-current="page">Дар бораи мо</a></nav>
+  </div><div class="language-switch" aria-label="Language"><a href="/panjtech/about/">RU</a><a href="/panjtech/tj/about/" aria-current="page">TG</a><a href="/panjtech/en/about/">EN</a></div></header>
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Шиносоӣ бо PanjTech</span>
+        <h1>Ғояҳо. Технология.<br><span>Имкониятҳо.</span></h1>
+        <p class="intro">PanjTech студияи мустақили таҳия аст, ки аз ноҳияи Панҷ илҳом гирифтааст. Мо бовар дорем, ки ғояҳои бузурги рақамӣ метавонанд аз ҳар ҷо оғоз шаванд — муҳим хоҳиши омӯхтан ва эҷод кардан аст.</p>
+        <div class="hero-actions"><a class="btn primary" href="../apps/">Дидани лоиҳаҳо&nbsp; ↗</a><a class="btn secondary" href="../">Ба саҳифаи асосӣ</a></div>
+      </div>
+    </section>
+    <section class="content">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Асоси мо</div><h2>Мо кистем ва чаро месозем</h2><p>Мо PanjTech-ро қадам ба қадам — тавассути таҷриба, озмоиш ва лоиҳаҳои худ месозем.</p></div>
+        <div class="story">
+          <article class="panel"><div class="symbol" aria-hidden="true">⌁</div><h3>Таърихи мо</h3><p>PanjTech ҳамчун лоиҳаи мустақил бо хоҳиши сохтани барномаҳо ва ҳалли рақамии худ пайдо шуд. Ном ва ғояи студия бо ноҳияи Панҷ пайванд доранд — маконе, ки моро ба андешаи васеъ ва пешрафт илҳом мебахшад.</p></article>
+          <article class="panel"><div class="symbol" aria-hidden="true">✦</div><h3>Ҳадафи мо</h3><p>Омӯхтани технологияҳои муосир, табдил додани ғояҳо ба маҳсулоти амалкунанда ва дастрасу фаҳмо сохтани абзорҳои рақамӣ. Ҳар лоиҳа имкони ба даст овардани таҷриба ва беҳтар шудан аст.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="content" style="background:#0d1425;border-block:1px solid rgba(177,159,255,.08)">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Равиши мо</div><h2>Принсипҳои PanjTech</h2><p>Се роҳнамо, ки барои рушди ҳар як лоиҳа кӯмак мекунанд.</p></div>
+        <div class="values">
+          <article class="value"><b>✦ Ташнагии дониш</b><p>Нав меомӯзем, савол медиҳем ва аз ҳалли масъалаҳои душвор наметарсем.</p></article>
+          <article class="value"><b>⌘ Эҷодкорӣ</b><p>Бо ғояҳо маҳдуд намешавем — онҳоро ба маҳсулоти воқеӣ табдил медиҳем.</p></article>
+          <article class="value"><b>↗ Рушд</b><p>Лоиҳаҳоро такмил медиҳем, таҷрибаро ба назар мегирем ва сифати корро баланд мебардорем.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="content">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Роҳи мо</div><h2>Нақшаҳои рушд</h2><p>Мо тадриҷан пеш меравем. Барои мо на танҳо оғоз кардани лоиҳаҳо, балки ба натиҷаи хуб расонидани онҳо муҳим аст.</p></div>
+        <div class="roadmap">
+          <article class="step"><span class="number">01</span><div><h3>Рушди барномаҳои худ</h3><p>Такмил додани Secret Apps ва сохтани маҳсулоти нави рақамии муфид.</p></div></article>
+          <article class="step"><span class="number">02</span><div><h3>Баланд бардоштани сифат</h3><p>Ба қулайӣ, амният, устуворӣ ва тарҳи қарорҳои худ диққат медиҳем.</p></div></article>
+          <article class="step"><span class="number">03</span><div><h3>Васеъ кардани имкониятҳо</h3><p>Аз худ кардани технологияҳои нав ва тадриҷан кушодани самтҳои нави таҳия.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="content" style="padding-top:0">
+      <div class="container closing">
+        <div class="kicker">Эҷодро идома медиҳем</div><h2>Ин танҳо оғоз аст.</h2>
+        <p>Ташаккур, ки бо PanjTech шинос мешавед ва лоиҳаҳои моро пайгирӣ мекунед. Дар пеш ғояҳо ва корҳои зиёде ҳастанд.</p>
+        <a class="btn primary" href="../apps/">Кушодани феҳристи барномаҳо&nbsp; ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container foot"><strong>PanjTech</strong><span>© 2026 PanjTech. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</span><span>Технология • Барномаҳо • Навоварӣ</span></div></footer>
+</body>
+</html>
