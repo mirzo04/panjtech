@@ -55,3 +55,14 @@
 .project-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:18px}
 .project-actions .button{margin-top:0!important}
 @media(max-width:560px){.project-actions{display:grid;grid-template-columns:1fr}.project-actions .button{width:100%}}
+
+/* PanjTech homepage: project approach cards */
+.approach-section{position:relative;background:linear-gradient(180deg,rgba(17,26,45,.28),rgba(9,13,26,0))}
+.approach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 auto;max-width:1000px}
+.approach-card{position:relative;min-height:190px;padding:25px 23px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,rgba(25,36,61,.88),rgba(15,23,40,.9));box-shadow:0 16px 42px rgba(0,0,0,.12);transition:transform .2s,border-color .2s,box-shadow .2s}
+.approach-card:hover{transform:translateY(-4px);border-color:rgba(183,160,255,.38);box-shadow:0 22px 48px rgba(0,0,0,.2)}
+.approach-number{display:inline-flex;align-items:center;justify-content:center;width:38px;height:34px;border:1px solid rgba(183,160,255,.25);border-radius:10px;background:rgba(151,120,255,.13);color:#d8ccff;font-size:12px;font-weight:850;letter-spacing:.5px}
+.approach-card h3{margin-top:20px;font-size:18px;letter-spacing:-.3px}
+.approach-card p{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.7}
+@media(max-width:760px){.approach-grid{grid-template-columns:1fr;max-width:560px}.approach-card{min-height:0;padding:22px}.approach-card h3{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){.approach-card{transition:none}}
