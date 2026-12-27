@@ -66,3 +66,26 @@
 .approach-card p{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.7}
 @media(max-width:760px){.approach-grid{grid-template-columns:1fr;max-width:560px}.approach-card{min-height:0;padding:22px}.approach-card h3{margin-top:14px}}
 @media(prefers-reduced-motion:reduce){.approach-card{transition:none}}
+
+
+/* PANJ TECH digital studio services and WhatsApp order form */
+.services-section{background:linear-gradient(180deg,rgba(17,26,45,.35),rgba(9,13,26,0))}
+.services-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;max-width:1080px;margin:0 auto 58px}
+.service-card{min-height:190px;padding:23px 20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(25,36,61,.88),rgba(15,23,40,.9))}
+.service-number{color:var(--purple-bright);font-size:11px;font-weight:850;letter-spacing:1px}
+.service-card h3{margin-top:18px;font-size:18px;letter-spacing:-.4px}
+.service-card p{margin-top:9px;color:var(--muted);font-size:13px;line-height:1.7}
+.contact-panel{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;max-width:1000px;margin:0 auto;padding:34px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,rgba(24,35,59,.94),rgba(15,23,40,.94));box-shadow:0 20px 55px rgba(0,0,0,.16)}
+.contact-copy .section-title{font-size:clamp(28px,3.5vw,38px)}
+.contact-copy>p{margin-top:14px;color:var(--muted);font-size:14px}
+.contact-number{color:#d8ccff!important;font-weight:750}
+.order-form{display:grid;gap:14px}
+.order-form label{display:grid;gap:7px;color:#e5e0ff;font-size:13px;font-weight:700}
+.order-form input,.order-form select,.order-form textarea{width:100%;min-height:46px;padding:12px 13px;border:1px solid rgba(177,159,255,.22);border-radius:10px;background:#0b1222;color:var(--text);font:inherit;font-size:14px}
+.order-form textarea{resize:vertical;min-height:105px}
+.order-form input:focus,.order-form select:focus,.order-form textarea:focus{outline:2px solid var(--purple-bright);outline-offset:2px}
+.order-form .button{width:100%;cursor:pointer;font:inherit;font-weight:750}
+.form-note,.form-status{color:var(--muted);font-size:11px;line-height:1.55}
+.form-status{color:#d8ccff}
+@media(max-width:900px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-panel{grid-template-columns:1fr;gap:24px}}
+@media(max-width:560px){.services-grid{grid-template-columns:1fr;max-width:520px}.service-card{min-height:0}.contact-panel{padding:23px 18px}.contact-copy .section-title{font-size:30px}}
